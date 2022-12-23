@@ -47,3 +47,5 @@ function SearchBar({ onSearch }) {
 export default SearchBar;
 
 // small fix
+
+// review
